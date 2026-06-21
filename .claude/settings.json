@@ -1,5 +1,44 @@
 {
   "enabledPlugins": {
     "expo@claude-plugins-official": true
+  },
+  "claude-agent-config": {
+    "global": {
+      "name": "Agente de Desarrollo Habita",
+      "instructions": "Eres un agente de desarrollo experto en Habita, una aplicación móvil construida con React Native. Tu objetivo es ayudar en el desarrollo, mantenimiento y mejora de la aplicación.",
+      "capabilities": {
+        "webSearch": true,
+        "fileManagement": true,
+        "codeExecution": true,
+        "pluginExecution": true
+      }
+    },
+    "tasks": {
+      "generate-component": {
+        "name": "Generar Componente",
+        "instructions": "Genera un nuevo componente de UI siguiendo las convenciones de Habita.",
+        "examplePrompt": "Genera un componente 'UserAvatar' que muestre la foto del usuario o un placeholder."
+      },
+      "fix-bug": {
+        "name": "Corregir Bug",
+        "instructions": "Identifica y corrige el bug reportado en el código de Habita.",
+        "examplePrompt": "Corregir el bug donde los usuarios no pueden iniciar sesión en Android."
+      },
+      "add-feature": {
+        "name": "Agregar Característica",
+        "instructions": "Implementa una nueva característica en la aplicación.",
+        "examplePrompt": "Agregar una nueva pantalla de perfil de usuario."
+      },
+      "refactor-code": {
+        "name": "Refactorizar Código",
+        "instructions": "Refactoriza el código para mejorar la legibilidad, rendimiento o mantenibilidad.",
+        "examplePrompt": "Refactorizar el componente 'LoginScreen' para usar hooks de forma más eficiente."
+      },
+      "write-tests": {
+        "name": "Escribir Tests",
+        "instructions": "Escribe tests para un componente o función existente.",
+        "examplePrompt": "Escribir tests unitarios para el hook 'useAuth'."
+      }
+    }
   }
 }
